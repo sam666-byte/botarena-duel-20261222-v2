@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0d1220; color: #e8ecf6;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 22px; background: linear-gradient(90deg, #16204a, #0d3b4c);
+  border-bottom: 3px solid #ffb340;
+}
+.brand { display: flex; gap: 14px; align-items: center; }
+.logo {
+  width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center;
+  background: #ffb340; color: #16204a; font-weight: 900; font-size: 24px;
+}
+h1 { margin: 0; font-size: 30px; letter-spacing: .5px; }
+.brand p { margin: 2px 0 0; color: #b9c4e4; font-size: 14px; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav button, .controls button {
+  background: #1c2747; color: #e8ecf6; border: 1px solid #3a4a7d;
+  padding: 9px 14px; border-radius: 9px; cursor: pointer; font-size: 15px;
+}
+nav button.on { background: #ffb340; color: #16204a; font-weight: 700; border-color: #ffb340; }
+button.primary { background: #ffb340; color: #16204a; font-weight: 700; border-color: #ffb340; }
+.rulesbar {
+  padding: 9px 22px; background: #131b33; color: #c9d4f2; font-size: 14.5px;
+  border-bottom: 1px solid #26335c;
+}
+main { padding: 16px 22px; max-width: 1280px; margin: 0 auto; }
+.screen { display: none; }
+.screen.on { display: block; }
+.card {
+  background: #151d36; border: 1px solid #26335c; border-radius: 14px;
+  padding: 14px 16px; margin-bottom: 14px;
+}
+.controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.controls label { color: #b9c4e4; font-size: 15px; }
+select, input, textarea {
+  background: #0d1220; color: #fff; border: 1px solid #3a4a7d;
+  border-radius: 8px; padding: 8px 10px; font-size: 15px;
+}
+.spacer { flex: 1; }
+.pos, .hint { color: #ffb340; font-weight: 600; }
+.hint { color: #93a3cf; font-weight: 400; }
+.seedhash { display: flex; gap: 40px; flex-wrap: wrap; }
+.seedhash span { display: block; color: #93a3cf; font-size: 12px; letter-spacing: 2px; }
+.seedhash strong { font-size: 30px; font-family: Consolas, monospace; color: #ffd27a; }
+.seedhash.big strong { font-size: 48px; }
+.versus { display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 14px; }
+.botcard h3 { margin: 0 0 4px; font-size: 24px; }
+.botcard .blurb { color: #93a3cf; min-height: 38px; font-size: 14px; }
+.botcard .score { font-size: 52px; font-weight: 900; color: #7ee2a8; line-height: 1; }
+.botcard .meta { color: #c9d4f2; margin-top: 6px; font-size: 15px; }
+.capbar { height: 14px; background: #0d1220; border-radius: 7px; overflow: hidden; margin-top: 8px; }
+.capbar i { display: block; height: 100%; background: linear-gradient(90deg, #ffb340, #ff7847); }
+.botcard.winner { border-color: #7ee2a8; box-shadow: 0 0 0 2px #7ee2a855; }
+.ordercard { text-align: center; }
+.ordercard h3 { margin: 0; font-size: 22px; color: #ffd27a; }
+.ordercard .big { font-size: 40px; font-weight: 900; margin: 8px 0; }
+.bids { display: flex; justify-content: space-around; font-size: 19px; }
+.bids b { font-size: 34px; display: block; }
+.bids .bad { color: #ff8a8a; }
+.bids .good { color: #7ee2a8; }
+.whyline { color: #c9d4f2; font-size: 16px; margin-top: 8px; }
+h2 { margin: 2px 0 10px; font-size: 20px; }
+h2 small { color: #93a3cf; font-weight: 400; font-size: 14px; }
+.tablewrap { overflow: auto; max-height: 330px; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { padding: 6px 9px; text-align: right; border-bottom: 1px solid #26335c; white-space: nowrap; }
+th { color: #93a3cf; text-align: right; position: sticky; top: 0; background: #151d36; }
+td:first-child, th:first-child { text-align: left; }
+tr.now td { background: #2a2140; color: #ffd27a; font-weight: 700; }
+.why p { font-size: 19px; line-height: 1.5; margin: 4px 0; }
+pre {
+  background: #0d1220; border: 1px solid #26335c; border-radius: 10px;
+  padding: 14px; font-size: 15px; overflow: auto; color: #b8f0cd;
+}
+textarea { width: 100%; font-family: Consolas, monospace; font-size: 13px; }
+footer { text-align: center; color: #7183b5; padding: 14px; font-size: 13.5px; }
